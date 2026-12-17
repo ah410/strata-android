@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Strata</string>
+    <string name="share_label">Upload to Strata</string>
+    <string name="channel_transfers">Uploads and downloads</string>
+    <string name="notify_both">Uploading %1$d, downloading %2$d</string>
+    <plurals name="notify_uploading">
+        <item quantity="one">Uploading %d file</item>
+        <item quantity="other">Uploading %d files</item>
+    </plurals>
+    <plurals name="notify_downloading">
+        <item quantity="one">Downloading %d file</item>
+        <item quantity="other">Downloading %d files</item>
+    </plurals>
+    <string name="notify_sign_in">Sign in to resume transfers</string>
+    <string name="notify_sign_in_text">Strata ended the session. Transfers continue where they stopped.</string>
+</resources>
