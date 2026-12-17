@@ -71,6 +71,9 @@ android {
 }
 
 dependencies {
+    constraints {
+        implementation(libs.guava) { because("Media3 1.11.1 pulls Guava 33.3.1, which has a high-severity DoS (SNYK-JAVA-COMGOOGLEGUAVA-20825054)") }
+    }
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)
     implementation(platform(libs.androidx.compose.bom))
