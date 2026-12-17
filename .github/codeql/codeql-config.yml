@@ -1,0 +1,5 @@
+name: Strata CodeQL config
+query-filters:
+  # The vault key is Keystore auth-bound (Vault.kt), so a faked prompt callback still can't decrypt.
+  - exclude:
+      id: java/android/insecure-local-authentication

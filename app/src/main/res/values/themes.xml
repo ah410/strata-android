@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Strata" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+    <!-- The share sheet target: same look, shown over the sending app. -->
+    <style name="Theme.Strata.Share" parent="Theme.Strata" />
+</resources>

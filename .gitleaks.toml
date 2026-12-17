@@ -1,0 +1,3 @@
+# Gitleaks config for CI and local scans. Add an allowlist here only for test data that trips a rule.
+[extend]
+useDefault = true
