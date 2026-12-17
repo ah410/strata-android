@@ -3,6 +3,8 @@ on:
   pull_request:
 permissions:
   contents: read
+  # Private repos need this for the action to list the PR's commits.
+  pull-requests: read
 jobs:
   commitlint:
     runs-on: ubuntu-latest
