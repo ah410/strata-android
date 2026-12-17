@@ -1,6 +1,7 @@
 [versions]
 agp = "9.5.3"
-kotlin = "2.5.0"
+# CodeQL rejects Kotlin >= 2.4.30; move to 2.5 once a stable CodeQL release supports it.
+kotlin = "2.4.21"
 coreKtx = "1.18.0"
 activityCompose = "1.13.0"
 composeBom = "2026.06.01"
