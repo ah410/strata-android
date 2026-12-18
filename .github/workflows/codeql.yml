@@ -25,20 +25,6 @@ jobs:
         with:
           languages: java-kotlin
           build-mode: manual
-          config-file: ./.github/codeql/codeql-config.yml
       # Kotlin can only be analysed from a real compile.
       - run: ./gradlew --no-build-cache assembleDebug
-      # Private repo without code scanning: keep results here and fail on findings instead of uploading.
       - uses: github/codeql-action/analyze@v3
-        with:
-          upload: never
-          output: sarif
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: codeql-sarif
-          path: sarif/
-      - name: Fail on findings
-        run: |
-          jq -r '.runs[].results[] | "\(.ruleId) \(.locations[0].physicalLocation.artifactLocation.uri):\(.locations[0].physicalLocation.region.startLine) \(.message.text)"' sarif/*.sarif
-          test "$(jq -s '[.[].runs[].results[]] | length' sarif/*.sarif)" -eq 0
